@@ -1,0 +1,7 @@
+# ATENÇÃO: DADOS 100% FICTÍCIOS - USO EXCLUSIVO DO LABORATÓRIO
+# Nenhuma destas credenciais é real. Não use em sistemas reais.
+
+API_KEY=FAKE-API-KEY-0000-DEMO-NAO-USE
+DB_HOST=db.exemplo.invalido
+DB_USER=admin_demo
+DB_PASSWORD=SenhaFalsa#123_DEMO
